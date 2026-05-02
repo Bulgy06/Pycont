@@ -1,0 +1,16 @@
+# Compiled C binary
+adocker
+
+# Log files and generated reports
+incident_report.json
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# VS Code environment files
+.vscode/
+
+# OS generated files
+.DS_Store
